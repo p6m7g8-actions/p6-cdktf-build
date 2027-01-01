@@ -1,6 +1,6 @@
-# p6m7g8-actions/cdktf-build
+# p6m7g8-actions/p6-cdktf-build
 
-- [p6m7g8-actions/cdktf-build](#p6m7g8-actionscdktf-build)
+- [p6m7g8-actions/p6-cdktf-build](#p6m7g8-actionsp6-cdktf-build)
   - [Usage](#usage)
 
 ## Usage
